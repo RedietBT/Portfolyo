@@ -123,6 +123,7 @@ export const CV_DATA = {
         { title: "Certificate 5", image: "/images/cert5.png", imagePlaceholder: "Add Cert 5 here" },
         { title: "Certificate 6", image: "/images/cert6.png", imagePlaceholder: "Add Cert 6 here" },
         { title: "Certificate 7", image: "/images/cert7.png", imagePlaceholder: "Add Cert 7 here" },
+        { title: "Certificate 8", image: "/images/cert8.png", imagePlaceholder: "Add Cert 8 here" },
     ],
     languages: [
         "English – Fluent",
