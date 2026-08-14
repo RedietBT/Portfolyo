@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
+import { FiGithub } from 'react-icons/fi';
 import { CV_DATA } from '../data/cvData';
 
 const Projects = () => {
@@ -62,6 +63,11 @@ const Projects = () => {
                                     {project.link && (
                                         <a href={project.link} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg text-sm font-bold hover:bg-primary-dark transition-colors">
                                             Visit Site <ExternalLink className="w-4 h-4" />
+                                        </a>
+                                    )}
+                                    {project.githubLink && (
+                                        <a href={project.githubLink} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-slate-800 text-white rounded-lg text-sm font-bold hover:bg-slate-700 transition-colors">
+                                            GitHub <FiGithub className="w-4 h-4" />
                                         </a>
                                     )}
                                     {project.links && project.links.map((link, lIdx) => (

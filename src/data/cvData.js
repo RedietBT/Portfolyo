@@ -34,6 +34,7 @@ export const CV_DATA = {
         },
         {
             title: "Core Banking learning project",
+            githubLink: "https://github.com/RedietBT/qershi-link",
             image: "/images/core-banking.png",
             imagePlaceholder: "Add Core Banking screenshot here",
             bullets: [
@@ -44,6 +45,7 @@ export const CV_DATA = {
         },
         {
             title: "GATO ERP System and BDA ERP System",
+            githubLink: "https://github.com/RedietBT/Gato",
             image: "/images/erp.png",
             imagePlaceholder: "Add ERP screenshot here",
             bullets: [
