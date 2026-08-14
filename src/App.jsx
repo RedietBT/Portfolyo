@@ -9,12 +9,7 @@ import Footer from './components/Footer';
 function App() {
   const [darkMode, setDarkMode] = useState(false);
 
-  // Initialize reading system preference
-  useEffect(() => {
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      setDarkMode(true);
-    }
-  }, []);
+
 
   // Update HTML tag for tailwind custom-variant dark
   useEffect(() => {

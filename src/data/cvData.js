@@ -75,7 +75,7 @@ export const CV_DATA = {
         { category: "APIs", text: "RESTful API Design & Integration", iconIcon: Globe },
         { category: "Tools", text: "Git, GitHub, Docker, Swagger / OpenAPI", iconIcon: Cpu },
         { category: "DevOps & Infrastructure", text: "Docker, Kubernetes, CI/CD, Containerization", iconIcon: Layers },
-        { category: "Concepts", text: "Clean Architecture, System Design", iconIcon: Code2 }
+        { category: "Concepts", text: "Clean Architecture, System Design, Hexagonal Architecture", iconIcon: Code2 }
     ],
     experience: [
         {
